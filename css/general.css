@@ -1,0 +1,136 @@
+:root {
+  --off-color: red;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.categorylist {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1em;
+}
+
+.categorylist a {
+  text-decoration: none;
+  padding: 2em;
+  color: white;
+  background-color: rgb(244, 166, 179);
+}
+
+.productlist main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 290px));
+  gap: 2rem;
+}
+
+.productlist article > * {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.subtle {
+  color: rgb(244, 166, 179);
+}
+.productlist article {
+  display: flex;
+  flex-direction: column;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 0;
+  margin: 2em;
+  font-weight: 400;
+  line-height: 1.5;
+  background-color: rgb(255, 226, 219);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+  margin-top: 1em;
+  font-weight: bold;
+}
+
+a {
+  padding-bottom: 2em;
+  color: black;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: pink;
+}
+
+label {
+  font-weight: bold;
+  display: flex;
+}
+
+button {
+  background-color: rgb(244, 166, 179);
+  padding: 0.5em 1em;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.productlist article.soldOut img {
+  opacity: 0.5;
+}
+.productlist article.soldOut::before {
+  content: "Sold Out";
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 1rem;
+  margin-bottom: -3.5em;
+}
+
+.discount {
+  color: rgb(254, 254, 254);
+  font-weight: bold;
+  padding: 0.5em;
+  background-color: rgb(244, 166, 179);
+}
+.productlist article .discounted {
+  display: none;
+}
+.productlist article.onSale .discounted {
+  display: flex;
+  justify-content: space-between;
+}
+
+.productlist article.onSale .price span {
+  text-decoration: line-through;
+  color: rgba(208, 76, 76, 0.5);
+}
+.productlist article button {
+  margin-top: auto;
+}
+.productlist article {
+  margin-bottom: 1rem;
+}
+
+.productlist {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+#productContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin: 2rem 0;
+}
